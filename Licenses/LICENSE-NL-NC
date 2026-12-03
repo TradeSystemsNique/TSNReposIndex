@@ -1,0 +1,265 @@
+Niquel & Leo NL-NC License
+
+Copyright (c) 2026 Nique_372 and Leo.
+All rights reserved, except those expressly granted below.
+
+This license governs the use, reproduction, distribution and modification of
+the software in this repository. By accessing, copying, modifying, running or
+distributing it, you agree to be bound by this license.
+
+
+1. DEFINITIONS
+
+    Terms written between <> are defined terms. The singular and the plural
+    have the same meaning (for example, <Derivative Work> and
+    <Derivative Works>).
+
+    <Project Code>
+        Includes the project's code, binaries, documentation and everything
+        related to the project.
+
+    <Compiled Form>
+        Any compiled form of the software that uses any fragment of the
+        <Project Code> in the compilation process (for example, .ex5, .exe).
+
+    <Derivative Work>
+        Any modification of the <Project Code> made by third parties. It
+        includes added code, changes, renaming of variables and any change
+        that makes the derived project not byte-for-byte identical to the
+        original.
+
+    <Code Forms>
+        The <Project Code> and the <Derivative Works>.
+
+    <Final Compiled Product>
+        Any executable (for example, .exe, .ex5) that uses the <Code Forms>
+        only internally to produce a compiled format.
+
+    <Commercial Use>
+        Any way of obtaining money using the <Code Forms>, in any of their
+        forms (compiled, source, etc.).
+
+    <Advisory>
+        Services of teaching, help and advice on how to use the
+        <Project Code>, as defined in [Advisory](./ASESORIAS.md).
+
+    <Freelance>
+        The development of custom software for a client in exchange for
+        payment, as defined in [Freelance](./FREELANCE.md).
+
+    <Text Generation Model>
+        Any AI system specifically designed to generate, complete, summarize,
+        translate or otherwise produce natural language text, including large
+        language models, generative pre-trained transformers,
+        instruction-tuned and chat models, and text-based foundation models
+        (for example, GPT, Claude, LLaMA, Mistral, Gemini, Grok, Qwen,
+        GPT-OSS, GLM and similar architectures), whether proprietary or open
+        source. It does not include systems whose primary purpose is
+        unrelated to natural language text generation, such as
+        classification, regression, recommendation, computer vision, tabular
+        data or audio models.
+
+    <Hosted Text Generation Service>
+        A cloud service operated by a third party that provides access to a
+        <Text Generation Model> (for example, Claude, ChatGPT, Gemini,
+        Copilot).
+
+    <Host>
+        A third-party website, cloud, platform or service that stores or
+        publishes user-uploaded content and is governed by terms of service
+        or a privacy policy.
+
+2. PERMISSIONS
+
+    You have permission to:
+
+    (1) Use the <Code Forms> for personal, non-commercial or commercial use
+        (Section 5).
+    (2) Use them in pipelines, datasets or machine learning systems that are
+        not <Text Generation Models>.
+    (3) Use them together with <Text Generation Models> for any of the uses
+        permitted in this section, in compliance with Section 6.
+    (4) Host them, publicly or privately, following Section 4.
+    (5) Modify the <Project Code> to create <Derivative Works> subject to
+        this license.
+    (6) Redistribute the <Code Forms> free of charge (Section 3).
+    (7) Charge for <Advisory Services> (Section 5.3).
+    (8) Commercialize a <Final Compiled Product> (Section 5.2).
+
+
+3. REDISTRIBUTION
+
+    Redistributing <Code Forms> requires compliance with the following rules:
+
+    (1) They must be accompanied by this license (or a clear notice with its
+        full text or a link to it).
+    (2) The original authors (Nique_372 and Leo) must be clearly credited.
+    (3) They must not be presented as an original or independent work.
+    (4) You may not charge for redistribution. If you wish to do so, see the
+        "COMMERCIAL USE" section, which covers it.
+
+    Every recipient is bound by this license. Since redistributing implies
+    that the recipient will host the code somewhere, Section 4 must also be
+    reviewed.
+
+
+4. HOSTING
+
+    4.1 <Compiled Forms>
+        They may be hosted on any site or cloud, with public or private
+        access, without distinction.
+
+    4.2 <Code Forms> hosted by you
+        If you host the <Code Forms> on infrastructure that you control (for
+        example, your own server), Section 4.3 does not apply. The other
+        sections of this license apply.
+
+    4.3 <Code Forms> on <Hosts>
+        You may not host the <Code Forms> on a <Host> whose terms of service,
+        privacy policy or equivalent documents mention, even minimally, that
+        uploaded content may be used or collected to train
+        <Text Generation Models>, whether by the <Host> itself or by third
+        parties.
+
+        (1) If the <Host>'s terms do not mention such use, hosting is
+            permitted. The fact that third parties can crawl public content
+            is a general characteristic of the internet and is not, by
+            itself, considered prohibited indirect use (see 6.1(d)).
+        (2) If the terms mention such use, hosting is prohibited, even if the
+            <Host> offers its users an option to opt out. That option does
+            not lift the prohibition.
+        (3) If a <Host>'s terms change and come to fall under case (2), you
+            must remove the <Code Forms> within [30] days of becoming aware
+            of the change.
+
+    4.4 Exception
+        <Hosted Text Generation Services> are excepted, under the terms of
+        Section 6.
+
+
+5. COMMERCIAL USE
+
+    5.1 <Code Forms> as source code
+        With respect to source code, only the following <Commercial Uses> are
+        permitted, that is, those in which money is obtained directly with
+        the source code (for compiled forms, see Section 5.2):
+
+        (1) <Advisory>, according to the terms of [Advisory](./ASESORIAS.md).
+        (2) <Freelance>, according to the terms of [Freelance](./FREELANCE.md).
+        
+        If the code becomes part of a compiled application, Section 5.2
+        applies.
+
+    5.2 <Final Compiled Product>
+        Any <Commercial Use> of a <Final Compiled Product> is permitted (for
+        example, direct sale, advisory, freelance, SaaS, trading, among
+        others), provided that all of the following conditions are met:
+
+        (1) Neither the <Project Code> nor any <Derivative Work> is
+            distributed, exposed or extracted, or made separately usable as a
+            library, within or alongside the product.
+        (2) The source code is not included or distributed with the product.
+        (3) The product is not presented as the <Project Code>, does not
+            replace it, and does not compete with it as a library or
+            infrastructure offering.
+
+    5.3 Notes
+        (1) In any case, if the <Commercial Use> involves a client, a mention
+            or notice crediting the original authors must be included.
+        (2) With the authors' explicit permission, broader commercial use of
+            the source code may be allowed.
+
+6. TEXT GENERATION MODELS
+
+    6.1 Training prohibition
+        With respect to <Text Generation Models>, it is prohibited to:
+
+        (a) Use the software, any part of it or any <Derivative Work> to
+            train, fine-tune, evaluate or improve a model of that kind.
+        (b) Include them in datasets intended to train such models.
+        (c) Use the outputs generated by running the software as training
+            data for such models.
+        (d) Do any of the above indirectly, through third parties,
+            intermediary services, automated processes or any other
+            mechanism, including knowingly exposing the software to a service
+            that uses submitted content for training (see 6.3).
+
+        This prohibition is limited to <Text Generation Models>, does not
+        restrict other types of machine learning and cannot be waived.
+
+    6.2 Permitted uses
+        Using the software with a <Text Generation Model> to understand,
+        explain, debug, document, refactor or build applications with it is
+        permitted and does not infringe Section 6.1, provided that Sections
+        6.3 and 6.4 are complied with.
+
+    6.3 Provider requirement
+        Before sending source code to a <Hosted Text Generation Service>, you
+        must verify that the provider offers at least one of the following
+        options, and you must enable it:
+
+        (a) A private or incognito mode in which conversations are not used
+            to train or improve the model.
+        (b) An account or privacy setting that disables the use of your
+            content to improve or train models.
+        (c) Contractual terms (for example, API or enterprise terms) under
+            which your content is not used for training.
+
+    6.4 No opt-out, no use
+        If a provider offers none of these mechanisms, you must not send it
+        source code.
+
+    6.5 Reference list (non-exhaustive)
+        See the list of AI models and how to disable improvement using your
+        data: [List](./AI_USE_LIST.md).
+        
+    6.6 Liability
+        Whoever complies with Sections 6.3 and 6.4 does not infringe Section
+        6.1(d) if the provider later breaches its own terms. Failure to
+        comply with Sections 6.3 or 6.4 constitutes an infringement of
+        Section 6.1(d).
+
+    6.7 Local models
+        Using the software as input to <Text Generation Models> run locally,
+        in inference mode only (without training, fine-tuning or data
+        collection), is not prohibited.
+
+
+7. DERIVATIVE WORKS
+
+    (1) Every <Derivative Work>, in source or compiled form, is automatically
+        governed by this license. You may not apply a different license to
+        it.
+    (2) Modifying the software does not remove or reduce any restriction of
+        this license.
+
+
+8. ANTI-CIRCUMVENTION
+
+    It is prohibited to:
+
+    (1) Decompile, disassemble or reverse engineer the <Compiled Form> in
+        order to obtain the source code and share it in violation of
+        Section 3.
+    (2) Copy the structure, logic or architecture of the software and rename
+        variables or functions, or translate it into another programming
+        language, in order to circumvent this license.
+    (3) Use <Advisory Services> as a means of charging for the software
+        itself.
+    (4) Remove or alter the authors' attribution or this license.
+
+
+9. TERMINATION
+
+    If you infringe any term of this license, your rights under it terminate
+    automatically and immediately. To regain them, you must obtain explicit
+    written authorization from the original authors.
+
+
+10. DISCLAIMER OF WARRANTIES
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+    OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE WARRANTIES OF
+    MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+    IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+    INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING FROM THE USE OF THE SOFTWARE.
