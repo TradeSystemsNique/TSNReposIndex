@@ -402,4 +402,4 @@ There is a progressive migration to these conventions.
 
 ---
 
-**Questions or suggestions?** Open an issue or contact [@nique_372](https://www.mql5.com/es/users/nique_372)
+**Questions or suggestions?** [Click here](https://forge.mql5.io/nique_372/TSNReposIndex/src/branch/main/CONTACT_ME)
