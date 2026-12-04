@@ -1,0 +1,1 @@
+The file has been moved to: https://forge.mql5.io/nique_372/TSNReposIndex/src/branch/main/Licenses/LICENSE-NL-NC
