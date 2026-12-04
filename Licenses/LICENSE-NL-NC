@@ -23,13 +23,24 @@ distributing it, you agree to be bound by this license.
         <Project Code> in the compilation process (for example, .ex5, .exe).
 
     <Derivative Work>
-        Any modification of the <Project Code> made by third parties. It
-        includes added code, changes, renaming of variables and any change
-        that makes the derived project not byte-for-byte identical to the
-        original.
+        The following are a <Derivative Work>:
+
+        (1) Any modification of the <Project Code>.
+        (2) Any code that copies, translates or adapts any part of the
+            <Project Code>, even a fragment.
+        (3) Any code whose main purpose is to re-expose, wrap or repackage
+            the <Project Code> or a <Derivative Work>, in whole or in
+            substantial part, as a reusable component for other developers,
+            even if its elements are renamed.
 
     <Code Forms>
         The <Project Code> and the <Derivative Works>.
+
+    <Consumer Code>
+        One's own code that uses the <Project Code> or a <Derivative Work>,
+        or both, solely by including them (#include), importing them or
+        calling their public interfaces, without copying or modifying them.
+        Configuration and parameter files are also <Consumer Code>.
 
     <Final Compiled Product>
         Any executable (for example, .exe, .ex5) that uses the <Code Forms>
@@ -225,13 +236,30 @@ distributing it, you agree to be bound by this license.
         collection), is not prohibited.
 
 
-7. DERIVATIVE WORKS
+7. DERIVATIVE WORKS \ INHERITANCE
 
-    (1) Every <Derivative Work>, in source or compiled form, is automatically
-        governed by this license. You may not apply a different license to
-        it.
-    (2) Modifying the software does not remove or reduce any restriction of
+    7.1 Every <Derivative Work> is governed by this license, in the part
+        that contains or derives from the <Project Code>, or that
+        repackages it. You may not apply another license to that part.
+
+    7.2 The <Consumer Code> does not inherit this license.
+
+    7.3 The fact that the <Consumer Code> does not inherit the license does
+        not change the fact that the <Project Code> and the <Derivative
+        Works> accompanying it retain this license, nor that the compiled
+        product is governed by Section 5.2.
+
+    7.4 Each component retains its own license. Anyone who combines
+        components under different licenses must comply with all of them.
+
+    7.5 If the <Consumer Code> is distributed together with the <Project
+        Code>, the license of the <Consumer Code> does not extend to the
+        <Project Code> and does not grant any rights over it.
+
+    7.6 Modifying the software does not remove or reduce any restriction of
         this license.
+
+    7.7 For <Derivative Work>, you hold the copyright only for what you modified.
 
 
 8. ANTI-CIRCUMVENTION
