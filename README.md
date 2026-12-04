@@ -78,11 +78,10 @@
 | Introsort | Fork of [amrali/Introsort](https://forge.mql5.io/amrali/Introsort) | MQL5 | [INHERITED] | 🌐 Public | Lib |
 | JsonParserByLeo | Fast JSON parser from the TSN ecosystem | MQL5 | [NL-NC] | 🌐 Public | Lib |
 | LitCycleKiller | Bot ict based on the LitCycle strategy | MQL5 | ? | ⛔ Unavailable | Bot |
-| LLmAgentsBasicTools | A collection of basic and reusable CLLmTool implementations for the TSN/LLM ecosystem. It serves as a foundation template that any project (dashboards, Telegram bots, MCP servers, etc.) can include to instantly provide its LLM agent with generic MT5 utilities without having to rewrite them every time. | MQL5 | [NL-NC] | 🌐 Public | Lib |
+| LLmAgentsBasicTools | A collection of basic and reusable CLLmTool implementations for the TSN/LLM ecosystem. | MQL5 | [NL-NC] | 🌐 Public | Lib |
 | LLmAgentsByLeo | Library that allows you to integrate the LLM agent API as GPT, with memory and tools. (Internal implementation) | MQL5 | [ARR] | ⛔ Unavailable | Lib |
 | LLmAgentsFinal | Fast library to integrate any LLM model with MT5... with access to tools, memory, etc. | MQL5 | [NL-ND-P] | 💰 Paid | Lib |
 | LLmRegiteryByLeo | models.dev service via DB for MT5 | MQL5, SQL | [NL-NC] | 🌐 Public | Lib |
-
 | MQL5Book | Fork of [rosh/MQL5Book](https://forge.mql5.io/rosh/MQL5Book) | MQL5 | [INHERITED] | 🌐 Public | All |
 | MQLArticles | MQL Articles is a repository that contains the basic structure of the complete framework by Leo\Nique_372, in addition to containing the codes that nique_372 implemented in his MQL5 articles (Ict, Risk Management, Position Management). | MQL5, SFILTER, Py | [NL-NC] | 🌐 Public | Lib + Bots + Indicators |
 | McpServer | Library that facilitates the connection of any tool that supports the MCP protocol with functions defined by you for MQL5. | MQL5 | [NL-ND-P] | 💰 Paid | Lib |
