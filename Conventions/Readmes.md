@@ -227,8 +227,3 @@ Optional horizontal banner at the very end, used mainly for larger/product-grade
 ```html
 <p align="center"><sub>Copyright © <YEAR> Niquel & Leo — TSN Ecosystem</sub></p>
 ```
-
-
----
-
-**Questions or suggestions?** Open an issue or contact [@nique_372](https://www.mql5.com/es/users/nique_372)
