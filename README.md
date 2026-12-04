@@ -107,7 +107,7 @@
 | TSNTranslations | Rapid translations for GUIs via (custom) JSON | MQL5 | [NL-NC] | 🌐 Public | Lib |
 | TbpWrraper | A set of wrapper classes that make using TheBotPlace API easier. | MQL5, YAML, C++, Python, TOML, CMake | [NL-NC] | 🌐 Public | Lib |
 | Team9 | Simple EMA trading bots/Chart patterns | MQL5 | ? | ⛔ Unavailable | Bot |
-| TelegramByLeo | TelegramByLeo is a Telegram library that provides an API, Poller, CommanderBot, and more for working with the Telegram API in MQL5, prioritizing super-fast performance. | MQL5 | [NL-ND] | 🌐 Public | Lib |
+| TelegramByLeo | TelegramByLeo is a Telegram library that provides an API, Poller, CommanderBot, and more for working with the Telegram API in MQL5, prioritizing super-fast performance. | MQL5 | [NL-NC] | 🌐 Public | Lib |
 | TelegramComplex | Telegram bot to send screenshots\messages at OnTradeTransaction events | MQL5 | [NL-NC] | ⛔ Unavailable | Bot |
 | TelegramControler | Bot that allows control of MT5 through LLM APIs and commands | MQL5 | ? | ⛔ Unavailable | Bot |
 | TheSmcIctIndEx | MQL5 EA examples using The Smc Ict Indicator buffers | MQL5 | [MIT] | 🌐 Public | Bots |
@@ -143,7 +143,7 @@ If you use any of my projects, please keep in mind:
 
 | Tag | Name | Description |
 |-----|------|-------------|
-| [NL-NC] | Custom No-LLM Non-Commercial | [NL-NC](./Licenses/LICENSE-NL-NC.md) |
+| [NL-NC] | Custom No-LLM Non-Commercial | [NL-NC](./Licenses/LICENSE-NL-NC) |
 | [NL-ND] | Custom No-LLM No-Derivatives |[NL-ND](./Licenses/LICENSE-NL-ND.md) |
 | [NL-ND-P] | Custom No-LLM No-Derivatives P=(Requerid acces for Private repos or Paid or Unlocked) |  [NL-ND-P](./Licenses/LICENSE-NL-ND-P.md) |
 | [FPU] | For Personal Use | [FPU](./Licenses/LICENSE-FPU.md) |
