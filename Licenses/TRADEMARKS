@@ -1,0 +1,72 @@
+TRADEMARK AND BRAND IDENTITY
+
+This document is part of the license that accompanies it. Terms between <>
+are defined in that license.
+
+
+1. THE <MARKS>
+
+    <Marks> means the following names, usernames, aliases, logos, icons and
+    visual assets, and any name or sign confusingly similar to them:
+
+        - "Trade Systems Nique"
+        - "nique_372"
+        - Names of repositories and products
+
+    The authors claim all rights in the <Marks>, whether or not they are
+    registered in any jurisdiction. This document does not depend on
+    registration, and nothing in it states that any <Mark> is registered.
+
+
+2. NO RIGHTS GRANTED
+
+    No trademark or brand rights of any kind are granted by the license,
+    except the uses permitted in Section 4 and any authorization given in
+    writing under Section 5.
+
+
+3. PROHIBITED USES
+
+    Except as permitted in Section 4, and without prior written permission
+    from the authors, you must not:
+
+    (1) Use the <Marks> to endorse, promote, or misrepresent any product,
+        service or <Derivative Work>.
+    (2) Present any modified or unmodified version of the <Project Code> as
+        officially created, endorsed, or affiliated with the authors.
+    (3) Use the <Marks> in domain names, social media handles, company,
+        product or service names, or commercial offerings.
+    (4) Reproduce or distribute any logo, icon or brand asset included in
+        the repository.
+
+
+4. PERMITTED USES
+
+    The following do not require permission:
+
+    (1) The attribution and notices required by the license, including
+        naming the authors.
+    (2) Keeping, as they are, the names that appear in the <Project Code>
+        (namespaces, file names, include paths, identifiers) when using the
+        <Project Code> as the license permits.
+    (3) Unmodified redistribution of the <Project Code>, including the
+        assets it contains, as the license permits.
+    (4) A factual, descriptive reference to state what a service, article
+        or product is about or compatible with (for example, "tutorial on
+        using [name]"), in plain text, without logos, and without
+        suggesting affiliation, endorsement or Official Status.
+
+
+5. PERMISSION AND OFFICIAL STATUS
+
+    To request permission or Official Status (as defined in the Advisory
+    Services Terms), contact the authors through the channels listed in the
+    CONTACT file. Only a written authorization coming from those channels is
+    valid.
+
+
+6. RELATION TO OTHER DOCUMENTS
+
+    The Advisory Services Terms and the Freelance Terms add specific rules
+    about the <Marks>. Where they are stricter, those rules also apply.
+    Violating this document is a violation of the license (Section 9).
