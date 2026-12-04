@@ -74,28 +74,50 @@ Relationship with the license
         <Freelancer> must inform the <Client> in writing that they will use
         <Licensed Components>, give them the <Component Manifest> and
         explain Sections 3 to 7 to them.
+
     2.2 The <Client>'s acceptance must appear in the text of the
         specification, not only in prior conversations.
+
     2.3 If the <Client> does not accept, the <Freelancer> may not use
         <Licensed Components> in that <Engagement>.
 
 3. CLIENT'S RIGHTS
 
-    3.1 The <Client> receives the rights over the <Consumer Code> created
-        for the <Engagement>, and may freely license, sublicense or assign
-        it (Section 7.2 of the license).
-    3.2 That assignment does not include the <Licensed Components>, not
+    3.1 That assignment (<Consumer Code>) does not include the <Licensed Components>, not
         even if the <Deliverable> uses them or is accompanied by them.
-    3.3 [Decision: rights of the <Freelancer> to reuse generic parts of the
-        <Consumer Code>.]
+
+    3.2 Reuse and ownership of other code. The <Freelancer> and the
+        <Client> decide by agreement, and must record in the specification
+        of the <Engagement> (or in a written agreement, if there is no
+        <Intermediary>), at least the following:
+
+        (1) Whether the <Freelancer> may reuse in other work any part of
+            the <Consumer Code>, and which parts.
+        (2) Who owns, and on what terms may be used, generic code
+            (libraries, helper functions, components) created during the
+            <Engagement>.
+        (3) Under what license the <Client> receives code that the
+            <Freelancer> wrote before the <Engagement> and includes in the
+            <Deliverable>.
+        (4) Whether modifications to <Licensed Components> are offered to
+            the authors of those components (see Section 4.3).
+
+    3.3 Limits. Whatever the parties agree:
+
+        (1) It cannot grant rights over the <Licensed Components> beyond
+            those granted by their licenses.
+        (2) <Derivative Works> remain governed by Section 7 of the license.
+        (3) It must respect the <Client>'s confidential information.
 
 4. LICENSED COMPONENTS
 
     4.1 The <Licensed Components> retain their license. Neither the
         <Freelancer> nor the <Client> may grant, sublicense or nullify
         rights over them.
+        
     4.2 The <Client> is a recipient of the <Licensed Components> and is
         bound by their license.
+
     4.3 The <Derivative Works> created during the <Engagement> are
         delivered under the license (Section 7.1).
 
