@@ -52,11 +52,11 @@ distributing it, you agree to be bound by this license.
 
     <Advisory>
         Services of teaching, help and advice on how to use the
-        <Project Code>, as defined in [Advisory](./ASESORIAS.md).
+        <Project Code>, as defined in [Advisory](./ASESORIAS).
 
     <Freelance>
         The development of custom software for a client in exchange for
-        payment, as defined in [Freelance](./FREELANCE.md).
+        payment, as defined in [Freelance](./FREELANCE).
 
     <Text Generation Model>
         Any AI system specifically designed to generate, complete, summarize,
