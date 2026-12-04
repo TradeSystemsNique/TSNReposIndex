@@ -1,0 +1,135 @@
+ADVISORY SERVICES TERMS
+
+Purpose
+    This document defines the terms under which any person may offer
+    paid services on how to use the <Project Code>, under the license it
+    accompanies. It does not set prices, delivery workflows or dispute
+    procedures: these are agreed between the parties or established by
+    the <Intermediary> they use.
+
+
+1. DEFINITIONS
+
+    <Advisory Services>
+        Teaching, help and advice services on HOW TO USE the
+        <Project Code>, including:
+
+        (a) Installation and setup.
+        (b) Configuration and parameter optimization according to the
+            needs of a <Client>.
+        (c) Explanation of how the <Project Code> works, including its
+            internal logic, architecture and operation (training,
+            consulting and advice).
+        (d) Troubleshooting, technical assistance and ongoing support,
+            including support with agreed availability (for example,
+            24/7).
+        (e) Educational content, courses or tutorials whose subject is
+            the use of the <Project Code>.
+
+    <Advisor>
+        Any person who offers <Advisory Services> in exchange for a fee.
+
+    <Client>
+        Any person who pays an <Advisor> for <Advisory Services>.
+
+    <Marks>
+        The names, usernames, aliases, logos, icons and visual assets
+        listed in the TRADEMARK file.
+
+    <Official Status>
+        A written authorization granted by the authors in accordance
+        with Section 5.
+
+
+2. PERMISSION
+
+    Any person may offer <Advisory Services> in exchange for a fee,
+    without prior authorization, provided that they comply with this
+    document and with the license.
+
+
+3. RULES FOR EVERY <ADVISOR>
+
+    3.1 The fee pays for the service, not the code. The price must not
+        include, conceal or be inflated to cover the <Project Code>. The
+        <Project Code> must be available free of charge under the
+        license, and this must be stated.
+    3.2 No conditioning. Access to the <Project Code> or its use must
+        not depend on the purchase of the services.
+    3.3 No bundles. The services are not sold together with the
+        <Project Code> or a <Derivative Work> as a single package. A
+        course or tutorial is only permitted if its subject is how to
+        use the <Project Code> and it does not include the <Project
+        Code> or its source code as part of the paid content.
+    3.4 No paid access to the code. Subscriptions or memberships whose
+        value consists of access to the <Project Code>, its updates,
+        signals or results are not permitted. Recurring fees are only
+        permitted for ongoing <Advisory Services>.
+    3.5 The source code rules still apply. Explanations may refer to the
+        <Project Code>, but any form of sharing it remains subject to
+        Sections 3 and 4 of the license, including the hosting rules for
+        the platforms where courses and materials are published. The
+        source code must not be the paid deliverable.
+    3.6 Commissioned development is not an <Advisory Service>. The
+        development of new features or custom work for a client in
+        exchange for payment is governed by the Freelance Terms.
+
+
+4. INDEPENDENCE AND MARKS
+
+    4.1 Third-party service. The <Advisor> must clearly state, in the
+        offer and in the materials delivered to the <Client>, that the
+        service is provided by an independent third party, and that the
+        authors do not provide, endorse or authorize it.
+    4.2 Not official. The <Advisor> must not present the service as
+        official, authorized, certified, partner or similar, unless they
+        hold <Official Status>.
+    4.3 Marks. The <Advisor> must not use the <Marks> for advertising or
+        promotion, nor in the service name, their brand, domain names,
+        social media handles, product names or logos. The <Advisor>
+        promotes the service under their own brand.
+    4.4 Descriptive reference. The <Advisor> may mention the <Project
+        Code> factually to indicate what the service covers (for
+        example, "course on using [name]"), without logos and without
+        suggesting any affiliation with the authors.
+    4.5 Mandatory notice. Offers and materials must include a notice
+        such as: "Independent service. Not provided, endorsed or
+        authorized by the authors of [name]."
+    4.6 No promises on behalf of the authors. The <Advisor> must not
+        attribute any warranty or commitment to the authors. The
+        <Advisor> is solely responsible for the service.
+
+
+5. OFFICIAL STATUS
+
+    5.1 The authors may grant <Official Status> to a specific <Advisor>
+        through a written agreement establishing its scope, duration and
+        the conditions of use of the <Marks>.
+    5.2 To apply for it, contact the authors through the CONTACT_ME file
+        of the repository (TSNReposIndex).
+    5.3 Without such a written agreement, no <Official Status> exists,
+        regardless of the <Advisor>'s experience, their collaboration or
+        any tolerance shown by the authors.
+    5.4 <Official Status> may be limited, renewed or revoked as set out
+        in the agreement.
+
+
+6. INFORMATION FOR THE <CLIENT>
+
+    Before the <Client> pays, the <Advisor> must inform them:
+
+    (1) That the <Project Code> is available free of charge under its
+        license, and where to obtain it.
+    (2) What the fee covers.
+    (3) That the service is independent (Section 4).
+    (4) That, upon receiving the <Project Code>, the <Client> is bound
+        by its license.
+
+
+7. COMPLIANCE
+
+    7.1 An <Advisor> who handles source code is a user of the license
+        and must comply with it in full, including Section 6 (text
+        generation services) when using it with any hosted AI service.
+    7.2 Breach of these terms may terminate the <Advisor>'s rights under
+        Section 9 of the license.
