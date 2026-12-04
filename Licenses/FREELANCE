@@ -1,0 +1,208 @@
+FREELANCE TERMS
+
+Purpose
+    This document defines the basic terms that apply to all freelance work
+    that uses <Licensed Components>, including the <Project Code>, under
+    the license it accompanies. Its rules apply when the <Freelancer> and
+    the <Client> accept this document, and they must be recorded in the
+    specification of the <Engagement> or, if there is no <Intermediary>, in
+    writing (Section 8.8).
+
+    Terms written between <> are terms defined in Section 1 of this
+    document or in the license.
+
+What it governs
+    (1) What happens to the library code (<Licensed Components>) when it is
+        used in an <Engagement>.
+    (2) What rights the <Client> receives over the code written for them,
+        and what rights they do not receive over the <Licensed Components>.
+    (3) How the <Licensed Components> may be delivered, with some minimum
+        rules (Section 5).
+    (4) What the <Freelancer> must communicate to the <Client>, and when,
+        to avoid misunderstandings.
+    (5) The conditions for using an <Intermediary> (Section 8).
+
+What it does not govern
+    This document does not define the workflow between the <Freelancer> and
+    the <Client>, nor the amounts, deadlines or payment conditions, nor the
+    arbitration or dispute resolution procedure. The parties agree on these,
+    or the <Intermediary> they use sets them. This document does not bind
+    the <Intermediary>, which is not a party (Section 8.1).
+
+    Regarding price, it only establishes that the price may not include the
+    value of the <Licensed Components> (Section 7) and that the <Component
+    Manifest> states who bears the cost of paid or restricted-access
+    components (Section 5.4).
+
+Relationship with the license
+    This document supplements the license and does not replace it. If there
+    is a conflict between the two, the license prevails. Nothing in this
+    document expands the rights that the license grants over the <Licensed
+    Components>, except with written authorization from the original
+    authors.
+
+1. DEFINITIONS
+
+    <Freelancer>
+        A person who develops custom software for a <Client> in exchange
+        for payment using <Licensed Components>.
+
+    <Client>
+        The person who commissions and pays for the <Engagement>.
+
+    <Licensed Components>
+        The <Project Code>, the <Derivative Works> and any other third-party
+        component that the <Deliverable> needs and that is subject to its
+        own license.
+
+    <Deliverable>
+        The <Consumer Code> written for the <Engagement>, its documentation,
+        the <Component Manifest> and the compiled product.
+
+    <Component Manifest>
+        A list of each <Licensed Component> used, with its official
+        repository, version (tag or commit), license and access conditions.
+
+    <Intermediary>
+        A platform, service or third party through which the <Freelancer>
+        and the <Client> contact each other, negotiate, pay, deliver the
+        work or resolve disputes.
+
+2. PRIOR NOTICE AND ACCEPTANCE
+
+    2.1 Before the specification of the <Engagement> is approved, the
+        <Freelancer> must inform the <Client> in writing that they will use
+        <Licensed Components>, give them the <Component Manifest> and
+        explain Sections 3 to 7 to them.
+    2.2 The <Client>'s acceptance must appear in the text of the
+        specification, not only in prior conversations.
+    2.3 If the <Client> does not accept, the <Freelancer> may not use
+        <Licensed Components> in that <Engagement>.
+
+3. CLIENT'S RIGHTS
+
+    3.1 The <Client> receives the rights over the <Consumer Code> created
+        for the <Engagement>, and may freely license, sublicense or assign
+        it (Section 7.2 of the license).
+    3.2 That assignment does not include the <Licensed Components>, not
+        even if the <Deliverable> uses them or is accompanied by them.
+    3.3 [Decision: rights of the <Freelancer> to reuse generic parts of the
+        <Consumer Code>.]
+
+4. LICENSED COMPONENTS
+
+    4.1 The <Licensed Components> retain their license. Neither the
+        <Freelancer> nor the <Client> may grant, sublicense or nullify
+        rights over them.
+    4.2 The <Client> is a recipient of the <Licensed Components> and is
+        bound by their license.
+    4.3 The <Derivative Works> created during the <Engagement> are
+        delivered under the license (Section 7.1). [Decision: ownership of
+        the modifications.]
+
+5. DELIVERY OF THE COMPONENTS
+
+    5.1 The <Freelancer> decides how to get the <Licensed Components> to
+        the <Client>. They may, for example, deliver them in a compressed
+        file, teach the <Client> to download them with a version control
+        system, use a private repository of the <Client> or integrate them
+        into the project. They may also deliver a <Derivative Work> of
+        their own, under the conditions of 5.3.
+
+    5.2 Minimum rules (mandatory, whatever the method):
+
+        (1) License and attribution. Each copy of a <Licensed Component> is
+            accompanied by its license and the attribution to its authors
+            (Section 3 of the license). The license notices of each file
+            are preserved even if the files are integrated or merged.
+        (2) Hosting. The source code of the <Licensed Components> is hosted
+            only in places permitted by Section 4 of the license. The
+            <Freelancer> checks the terms of the service before using it,
+            including those for attachments on the platform where the
+            <Engagement> is posted.
+        (3) Reproducibility. The <Component Manifest> pins the exact version
+            of each component and is accompanied by the build instructions.
+
+    5.3 Derivative Works. If the <Freelancer> delivers a modified, merged or
+        repackaged version of a component, it is a <Derivative Work>. The
+        <Component Manifest> states what changed, and the work is delivered
+        under the license (Section 7.1).
+
+    5.4 Paid or restricted-access components. The <Component Manifest>
+        states who obtains access and who bears the cost.
+
+    5.5 The <Freelancer> informs the <Client> that, upon receiving the
+        <Licensed Components>, they are bound by their license, including
+        the hosting rules.
+
+6. CLIENT'S USE
+
+    6.1 The <Client> must comply with Sections 3 and 4 of the license when
+        sharing or hosting the <Licensed Components>, including the rule on
+        <Hosts>.
+    6.2 The <Client> may commercialize their compiled product in accordance
+        with Section 5.2 of the license.
+    6.3 The <Client> may give the <Deliverable> and the <Licensed
+        Components> to another developer for maintenance, with the license
+        attached. If that developer charges for custom work with them, they
+        need these terms or authorization from the authors.
+
+7. PRICE
+
+    7.1 The price pays for the <Freelancer>'s work, not for the <Licensed
+        Components>.
+    7.2 The <Project Code> may not be sold, nor may its use be made
+        conditional on this payment.
+
+8. INTERMEDIARIES
+
+    8.1 Scope. This document binds the <Freelancer> and the <Client> who
+        accept it. It does not bind the <Intermediary>, which is not a
+        party.
+
+    8.2 Condition of use. The <Freelancer> may only use an <Intermediary>
+        for an <Engagement> with <Licensed Components> if the rules of that
+        <Intermediary> allow the parties to agree on and keep a record of
+        the terms of this document, in particular:
+
+        (1) The prior notice and the <Client>'s acceptance (Section 2).
+        (2) The exclusion of the <Licensed Components> from the assignment
+            of rights (Sections 3 and 4).
+        (3) The <Component Manifest>.
+        (4) The minimum delivery rules (Section 5.2).
+
+    8.3 Freedom of the parties. This document does not require any workflow,
+        price or procedure of the <Intermediary>. The parties apply these
+        terms within the rules that the <Intermediary> allows.
+
+    8.4 Conflict. If a rule of the <Intermediary> prevents these terms from
+        being applied, the <Freelancer> must resolve this before accepting
+        the <Engagement>, for example by including the corresponding clause
+        in the specification. If that is not possible, they may not use
+        <Licensed Components> in that <Engagement>.
+
+    8.5 No additional rights. No rule of the <Intermediary>, nor its
+        resolution of a dispute, grants the <Client> or third parties any
+        rights over the <Licensed Components> that the license does not
+        grant. The <Freelancer> may not accept conditions that imply this.
+
+    8.6 Record. The prior notice, the acceptance and the <Component
+        Manifest> must be recorded in the channel that the <Intermediary>
+        recognizes as valid for resolving disputes.
+
+    8.7 Changes to rules. If the <Intermediary> changes its rules during the
+        <Engagement> in a way that prevents compliance with this document,
+        the <Freelancer> informs the <Client> and does not deliver new
+        <Licensed Components> through that channel until this is resolved.
+
+    8.8 No intermediary. If the <Freelancer> and the <Client> do not use an
+        <Intermediary>, this document applies all the same, and they must
+        keep a written record of the acceptance.
+
+MODEL CLAUSE FOR THE SPECIFICATION
+
+    "The development uses components with their own licenses, listed in the
+    Component Manifest. The exclusive rights transferred to the Client cover
+    only the code written specifically for this engagement. The components
+    in the Manifest are excluded; they are governed by their own licenses,
+    which the Client accepts."
