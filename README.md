@@ -24,9 +24,7 @@
 - **Organization:** TSN
 - **Platform:** [MQL5 Algo Forge as main platform](https://forge.mql5.io) and [GitHub as a mirror for certain repos (web, mcp, etc.)](https://github.com/TradeSystemsNique) 
 - **Products:** [MQL5 Market](https://www.mql5.com/es/users/nique_372/seller) and [TheBotPlace](https://www.thebotplace.com/user/46vILTzIIBbqDhugEvqWGlc8rl52)
-- **Contact:**
-> - [MQL5 Chats](https://www.mql5.com/es/users/nique_372)
-> - [Telegram](http://t.me/trade_system_nique)
+- **Contact:**: [CONTACT_ME](./CONTACT_ME)
   
 
 ### Authors
