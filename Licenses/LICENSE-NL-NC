@@ -79,6 +79,11 @@ distributing it, you agree to be bound by this license.
         A third-party website, cloud, platform or service that stores or
         publishes user-uploaded content and is governed by terms of service
         or a privacy policy.
+        
+    <Marks>
+        The names, usernames, aliases, logos, icons and visual assets
+        listed in the TRADEMARK file.
+        
 
 2. PERMISSIONS
 
@@ -289,8 +294,13 @@ distributing it, you agree to be bound by this license.
     automatically and immediately. To regain them, you must obtain explicit
     written authorization from the original authors.
 
+10. MARKS
+    
+    This license grants no rights in the <Marks>. Their use is governed
+    by the TRADEMARK file, which is part of this license.
 
-10. DISCLAIMER OF WARRANTIES
+
+11. DISCLAIMER OF WARRANTIES
 
     THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
     OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE WARRANTIES OF
