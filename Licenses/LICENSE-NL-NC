@@ -242,8 +242,9 @@ distributing it, you agree to be bound by this license.
         that contains or derives from the <Project Code>, or that
         repackages it. You may not apply another license to that part.
 
-    7.2 The <Consumer Code> does not inherit this license.
-
+    7.2 The <Consumer Code> does not inherit this license. Its owner may
+        license, sublicense or assign it as they see fit.
+        
     7.3 The fact that the <Consumer Code> does not inherit the license does
         not change the fact that the <Project Code> and the <Derivative
         Works> accompanying it retain this license, nor that the compiled
@@ -259,8 +260,13 @@ distributing it, you agree to be bound by this license.
     7.6 Modifying the software does not remove or reduce any restriction of
         this license.
 
-    7.7 For <Derivative Work>, you hold the copyright only for what you modified.
-
+    7.7 The author of a <Derivative Work> holds the copyright in the
+        original contributions they add, subject to this license. The
+        authors of the <Project Code> retain all rights in it. Holding
+        copyright in a contribution does not allow applying another license
+        to the part governed by Section 7.1. The holder of a contribution
+        may be changed by written agreement between the parties
+        (for example, an assignment to a client).
 
 8. ANTI-CIRCUMVENTION
 
