@@ -13,11 +13,11 @@ Que hace:
                  si no, 2 lineas `//` justo despues del ultimo #property. Si el archivo ya tiene una cabecera
                  de OTRA licencia, la reemplaza.
 
-Omite: .git, Old, node_modules, .vs, archivos generados (la palabra "generated" en las primeras lineas),
+Omite: archivos sin trackear o con cambios sin commitear (no pisa tu trabajo en curso), .git, Old, node_modules, .vs, archivos generados (la palabra "generated" en las primeras lineas),
 y archivos que no son UTF-8.
 NO usar sobre repos NL-ND-P (de pago) sin revisar: este script no los trata.
 """
-import os, re, sys
+import os, re, subprocess, sys
 
 NL_URL = 'https://forge.mql5.io/nique_372/TSNReposIndex/src/branch/main/Licenses/LICENSE-NL-NC'
 AFS_URL = 'https://forge.mql5.io/nique_372/TSNReposIndex/src/branch/main/Licenses/LICENSE-APP-FINAL-SIMPLE.md'
@@ -28,6 +28,23 @@ TARGETS = {
 BADGES = ('NL--NC-yellow', 'NL--ND-red', 'AFS-orange')
 SKIP_DIRS = {'.git', 'Old', 'node_modules', '.vs'}
 MARK = 'SPDX-License-Identifier'
+
+
+def git_sets(repo):
+    """(tracked, dirty): rutas relativas (con /) de archivos versionados y de los que tienen cambios sin commitear."""
+    def run(*args):
+        r = subprocess.run(['git', '-C', repo] + list(args), capture_output=True)
+        return r.stdout.decode('utf-8', errors='replace') if r.returncode == 0 else None
+    out = run('ls-files', '-z')
+    if out is None:
+        return None, set()
+    tracked = {x for x in out.split('\0') if x}
+    st = run('status', '--porcelain', '-z') or ''
+    dirty = set()
+    for ent in st.split('\0'):
+        if len(ent) > 3:
+            dirty.add(ent[3:])
+    return tracked, dirty
 
 
 def rd(path):
@@ -160,11 +177,21 @@ def main():
     print(' ', do_license(repo, T, apply, lf))
     print(' ', do_readme(repo, T, apply))
     cnt, changed = {}, []
+    tracked, dirty = git_sets(repo)
     for root, dirs, files in os.walk(repo):
         dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
         for f in files:
             if f.endswith(('.mqh', '.mq5')):
                 path = os.path.join(root, f)
+                rel = os.path.relpath(path, repo).replace(os.sep, '/')
+                if tracked is not None and rel not in tracked:
+                    cnt['skip_sin_trackear'] = cnt.get('skip_sin_trackear', 0) + 1
+                    print('   omitido (sin trackear):', rel)
+                    continue
+                if rel in dirty:
+                    cnt['skip_con_cambios'] = cnt.get('skip_con_cambios', 0) + 1
+                    print('   omitido (cambios sin commitear):', rel)
+                    continue
                 r = do_file(path, T, apply)
                 cnt[r] = cnt.get(r, 0) + 1
                 if r in ('doxygen', 'property', 'banner', 'tope', 'reemplazada'):
