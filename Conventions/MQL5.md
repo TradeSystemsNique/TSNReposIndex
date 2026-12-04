@@ -400,6 +400,3 @@ All these fields are defined before creating the file, some when creating the pr
 
 There is a progressive migration to these conventions.
 
----
-
-**Questions or suggestions?** [Click here](https://forge.mql5.io/nique_372/TSNReposIndex/src/branch/main/CONTACT_ME)
