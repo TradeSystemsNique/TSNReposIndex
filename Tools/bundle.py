@@ -330,6 +330,16 @@ def repo_root(p):
     return None
 
 
+def repo_name(root):
+    """Nombre del repo: el de la URL de origin (un checkout de CI vive en una carpeta con otro nombre); si no, el de la carpeta."""
+    rc, url = git(root, 'config', '--get', 'remote.origin.url')
+    if rc == 0 and url:
+        n = re.sub(r'\.git$', '', re.split(r'[/\\]', url.rstrip('/'))[-1])
+        if n:
+            return n
+    return root.name
+
+
 def license_of(root):
     f = root / 'LICENSE'
     if not f.exists():
@@ -364,8 +374,8 @@ def components(b):
 
 def gate(comps, orphans, allow, lenient):
     errs, warns, info = [], [], []
-    for root in sorted(comps, key=lambda r: r.name.lower()):
-        name, files = root.name, comps[root]
+    for root in sorted(comps, key=lambda r: repo_name(r).lower()):
+        name, files = repo_name(root), comps[root]
         lic, text = license_of(root)
         if lic is None:
             errs.append('%s: no tiene LICENSE' % name)
