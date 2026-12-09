@@ -117,7 +117,7 @@
 | TimeUtils | Fork of [amrali/TimeUtils](https://forge.mql5.io/amrali/TimeUtils) | MQL5 | [INHERITED] | 🌐 Public | Lib |
 | TlgNewsInformer |  Economic calendar watcher that sends a heads-up to Telegram before a scheduled news event hits.  | MQL5 | [AFS] | 🌐 Public | Util-EA |
 | TsnTables | Global arrays of the TSN ecosystem | MQL5 | MIT | 🌐 Public | Lib |
-| WebUtilsByLeo | FAST Web utilities for MQL5 (full multipart, URLEncode, etc.) |  | MQL5 | [NL-ND-P] | 🔒 Request access | Lib |
+| WebUtilsByLeo | FAST Web utilities for MQL5 (full multipart, URLEncode, etc.) |  MQL5 | [NL-NC] | 🌐 Public | Lib |
 | VmByLeo | Complete functional Fast language made in Pure MQL5. Functions, ifs, loops, all MQL5 data types (int, datetime, color, string) | MQL5 | ? | ⛔ Unavailable | Lib |
 | WorkflowsByLeo | A library that allows you to run workflows in an MT5 bot. Both asynchronous and synchronous jobs that require OnTimer\OnChartEvent to function... all through a YAML file where the user defines each step of the flow. | MQL5, YAML | [NL-NC] | 🌐 Public | Lib |
 | Xoshiro256 | Fork of [amrali/Xoshiro256](https://forge.mql5.io/amrali/Xoshiro256) | MQL5 | [INHERITED] | 🌐 Public | Lib |
