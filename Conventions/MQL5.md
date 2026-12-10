@@ -357,6 +357,8 @@ Always include at the beginning:
 #property copyright "Copyright <YEAR>, <YOUR NAME>"
 #property link "<URL>"
 #property strict
+// SPDX-License-Identifier: <LICENSE_ID>
+// Copyright (c) <YEAR> <YOUR NAME>. <LICENSE_NAME> License: <LICENSE_URL>
 
 #ifndef REPONAME_PATHTOFILE
 #define REPONAME_PATHTOFILE
@@ -370,8 +372,16 @@ Always include at the beginning:
 - **YEAR**: Current year
 - **YOUR NAME**: Name of the code writer\org
 - **URL**: Creator's URL, e.g.: [Website, MQL5 Profile, Personal Website, Github, etc..]
+- **LICENSE_ID**: SPDX identifier of the repository license, the same value as `meta.license` in its `tsn_meta.yaml` (e.g. `LicenseRef-TSN-NL-NC`, `LicenseRef-TSN-AFS`, `MIT`)
+- **LICENSE_NAME**: Short license name, e.g.: `TSN-NL-NC`, `TSN-AFS`, `MIT`
+- **LICENSE_URL**: Link to the license text (omitted for `MIT`)
 
 All these fields are defined before creating the file, some when creating the project, others in the file itself.
+
+**SPDX rule:** every file header MUST contain a comment with the SPDX identifier (`SPDX-License-Identifier: <LICENSE_ID>`).
+- Place it right after the last `#property` line (two `//` lines, as in the example above).
+- If the file already has a Doxygen `@file` block, put it inside that block instead, as `@par License` followed by `<LICENSE_NAME>: <LICENSE_URL>` and `SPDX-License-Identifier: <LICENSE_ID>`.
+- Does not apply to generated files, `Old/` folders, or third-party code (which keeps its own license and header).
 
 ---
 

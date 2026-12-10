@@ -38,7 +38,7 @@ Centered, top of the file. Language, platform, author, and profile link at minim
 </p>
 ```
 
-If the repo has a defined license tag ([NL-NC], [NL-ND], [FPU], [ARR]...), the corresponding badge from [Badges/BADGES.md](../Badges/BADGES.md) can be added here too.
+If the repo has a defined license tag ([TSN-NL-NC], [TSN-NL-ND], [TSN-FPU], [TSN-ARR]...), the corresponding badge from [Badges/BADGES.md](../Badges/BADGES.md) can be added here too.
 
 ---
 
@@ -94,7 +94,7 @@ RepoName/
 
 ## 5. License Warning (conditional)
 
-Only if the repo requires a purchase, unlock, or explicit request for access ([NL-ND-P], paid, or unlockable per [TSNReposIndex/README.md](../README.md) legend). State clearly what's required before the code is usable, and link to the product/unlock page.
+Only if the repo requires a purchase, unlock, or explicit request for access ([TSN-NL-ND-P], paid, or unlockable per [TSNReposIndex/README.md](../README.md) legend). State clearly what's required before the code is usable, and link to the product/unlock page.
 
 ```markdown
 ## ⚠️ License Notice

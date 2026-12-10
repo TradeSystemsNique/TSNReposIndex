@@ -1,38 +1,38 @@
-## NL-NC
+## TSN-NL-NC
 
 <a href="./LICENSE">
-  <img src="https://img.shields.io/badge/License-Nique%26Leo%20NL--NC-yellow.svg"/>
+  <img src="https://img.shields.io/badge/License-TSN--NL--NC-yellow.svg"/>
 </a>
 
 ```html
 <a href="./LICENSE">
-  <img src="https://img.shields.io/badge/License-Nique%26Leo%20NL--NC-yellow.svg"/>
+  <img src="https://img.shields.io/badge/License-TSN--NL--NC-yellow.svg"/>
 </a>
 ```
 
-## NL-ND
+## TSN-NL-ND
 <a href="./LICENSE">
-  <img src="https://img.shields.io/badge/License-Nique%26Leo%20NL--ND-red.svg"/>
+  <img src="https://img.shields.io/badge/License-TSN--NL--ND-red.svg"/>
 </a>
 
 ```html
 <a href="./LICENSE">
-  <img src="https://img.shields.io/badge/License-Nique%26Leo%20NL--ND-red.svg"/>
+  <img src="https://img.shields.io/badge/License-TSN--NL--ND-red.svg"/>
 </a>
 ```
 
-## FPU 
+## TSN-FPU 
 <a href="./LICENSE">
-  <img src="https://img.shields.io/badge/License-Nique%26Leo%20FPU-orange.svg"/>
+  <img src="https://img.shields.io/badge/License-TSN--FPU-orange.svg"/>
 </a>
 
 ```html
 <a href="./LICENSE">
-  <img src="https://img.shields.io/badge/License-Nique%26Leo%20FPU-orange.svg"/>
+  <img src="https://img.shields.io/badge/License-TSN--FPU-orange.svg"/>
 </a>
 ```
 
-## ARR 
+## TSN-ARR 
 <a href="./LICENSE">
   <img src="https://img.shields.io/badge/License-All_Rights_Reserved-darkred.svg"/>
 </a>
@@ -57,14 +57,14 @@
 
 
 
-## App Final Simple (AFS)
+## App Final Simple (TSN-AFS)
 <a href="./LICENSE">
-  <img src="https://img.shields.io/badge/License-Nique%26Leo%20AFS-orange.svg"/>
+  <img src="https://img.shields.io/badge/License-TSN--AFS-orange.svg"/>
 </a>
 
 ```html
 <a href="./LICENSE">
-  <img src="https://img.shields.io/badge/License-Nique%26Leo%20AFS-orange.svg"/>
+  <img src="https://img.shields.io/badge/License-TSN--AFS-orange.svg"/>
 </a>
 ```
 
